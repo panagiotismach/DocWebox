@@ -36,6 +36,7 @@
             $doctor = null;
 
             try {
+                $id = (int)$id;
                 $sql = "SELECT * FROM `$this->table` WHERE `id` = $id";
 
                 $result = $this->mysqli->query($sql);
